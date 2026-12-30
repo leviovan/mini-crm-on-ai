@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мини-CRM</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="dist/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <span class="brand">Мини-CRM</span>
+      <nav class="nav" aria-label="Разделы">
+        <a href="#/leads" data-route="leads">Лиды</a>
+        <a href="#/companies" data-route="companies">Компании</a>
+        <a href="#/deals" data-route="deals">Сделки</a>
+        <a href="#/users" data-route="users">Пользователи</a>
+      </nav>
+      <button type="button" class="btn btn--secondary topbar__reset" id="reset-btn">Сбросить демо-данные</button>
+    </div>
+  </header>
+
+  <div class="toasts">
+    <p class="toast toast--ok" id="toast-status" role="status"></p>
+    <p class="toast toast--error" id="toast-alert" role="alert"></p>
+  </div>
+
+  <main class="container main" id="main"></main>
+
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="modal__body">
+      <h2 id="modal-title" class="modal__title"></h2>
+      <div id="modal-content" class="modal__content"></div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

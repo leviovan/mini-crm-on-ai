@@ -1,0 +1,27 @@
+// Дизайн-токены мини-CRM (согласованы с docs/architecture.md §8).
+$bg: #f4f6f9;
+$surface: #ffffff;
+$text: #1b2430;
+$muted: #5a6675;
+$border: #d8dee6;
+$border-strong: #b9c2ce;
+$header-row: #f8fafc;
+$divider: #e4e8ee;
+$accent: #1d4ed8;
+$accent-hover: #1e40af;
+$accent-soft: #e8eefd;
+$danger: #b42318;
+$danger-hover: #912018;
+$danger-soft: #fdeceb;
+$success: #067647;
+$success-soft: #e7f6ec;
+$focus: #1d4ed8;
+
+$radius-sm: 8px;
+$radius-lg: 12px;
+$shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+$font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+$bp-header: 900px; // шапка в две строки
+$bp-cards: 860px;  // таблицы → карточки
+$bp-phone: 560px;  // узкий экран

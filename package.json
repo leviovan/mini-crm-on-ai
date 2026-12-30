@@ -1,0 +1,18 @@
+{
+  "name": "mini-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Мини-CRM: лиды, компании, сделки и пользователи на чистых HTML, SCSS и JS.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "sass styles/main.scss dist/styles.css --no-source-map --style=compressed",
+    "watch": "sass --watch styles/main.scss:dist/styles.css --no-source-map",
+    "start": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}
